@@ -14,6 +14,10 @@ Get the latest zip under **[Releases](../../releases/latest)**.
    `ShooterGame\Binaries\Win64\ArkApi\Plugins\`
 3. Restart the server.
 
+> **Antivirus warning:** all my plugins are protected with Themida to prevent copying.
+> Some antivirus programs flag Themida-protected files as suspicious; this is a false
+> positive. If your antivirus blocks the DLL, add an exception for the plugin folder.
+
 ## Configuration
 
 `config.json`:
