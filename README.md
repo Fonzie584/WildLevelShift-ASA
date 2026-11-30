@@ -28,7 +28,7 @@ Get the latest zip under **[Releases](../../releases/latest)**.
 
 ## Support
 
-Report bugs under **Issues** or on Discord: <your Discord invite link>
+Report bugs under **Issues** or on Discord: <[your Discord invite link](https://discord.gg/Z5ES5SjbD5)>
 
 ## License
 
